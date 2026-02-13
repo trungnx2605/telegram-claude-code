@@ -33,7 +33,14 @@ If you use conda/anaconda, make sure you install in the right environment.
 
 ### 4. Configure
 
-Edit `start.sh` and fill in your values:
+Copy the template and fill in your values:
+
+```bash
+cp start.sh start.local.sh
+# Now edit start.local.sh with your actual credentials
+```
+
+Edit `start.local.sh` and fill in your values:
 
 ```bash
 export TELEGRAM_BOT_TOKEN="your-bot-token-here"
@@ -50,13 +57,13 @@ export CLAUDE_WORK_DIR="/path/to/your/project"
 ### 5. Run
 
 ```bash
-./start.sh
+./start.local.sh
 ```
 
 To keep it running in the background:
 
 ```bash
-nohup ./start.sh &
+nohup ./start.local.sh &
 ```
 
 ## Usage
@@ -122,4 +129,5 @@ telegram-claude-bridge/
 - Only your Telegram user ID can interact with the bot
 - `--dangerously-skip-permissions` is enabled so Claude can act without confirmation prompts — be mindful of what you ask it to do
 - The bot runs locally on your Mac using your local Claude Code authentication
-- Do not share your `start.sh` file (it contains your bot token)
+- Do not share your `start.local.sh` file (it contains your bot token)
+- The `start.sh` template is safe to commit, but `start.local.sh` with your real credentials is excluded from git

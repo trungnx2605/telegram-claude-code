@@ -7,7 +7,14 @@ __pycache__/
 venv/
 env/
 ENV/
-.gitignore
+
+# Environment and secrets
+.env
+start.local.sh
+
+# Logs
+*.log
+nohup.out
 
 # macOS
 .DS_Store
