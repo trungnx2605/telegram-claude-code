@@ -1,6 +1,3 @@
-# Sensitive configuration
-start.sh
-
 # Python
 __pycache__/
 *.py[cod]
